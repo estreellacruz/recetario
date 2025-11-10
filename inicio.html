@@ -1,0 +1,130 @@
+<!-- ...existing code... -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="estilos.css">
+    <title>Recetario Internacional</title>
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="content">
+            <h1>Recetario Internacional</h1>
+            <p class="tagline">Sabores del mundo: recetas tradicionales y contemporáneas</p>
+
+            <div class="controls">
+                <input id="search" type="search" placeholder="Buscar receta, ingrediente o cocina..." aria-label="Buscar recetas">
+                <select id="filter-categoria" aria-label="Filtrar por categoría">
+                    <option value="all">Todas las categorías</option>
+                    <option value="entradas">Entradas</option>
+                    <option value="platos">Platos principales</option>
+                    <option value="postres">Postres</option>
+                    <option value="bebidas">Bebidas</option>
+                </select>
+            </div>
+
+            <div class="flags" aria-label="Cocinas del mundo">
+                <a href="mexico.html" title="México" class="flag"><img src="https://images.unsplash.com/photo-1547407966-4ed1a43b6f1c?q=80&w=200&auto=format&fit=crop" alt="México" loading="lazy"><span>México</span></a>
+                <a href="china.html" title="China" class="flag"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=200&auto=format&fit=crop" alt="China" loading="lazy"><span>China</span></a>
+                <a href="italia.html" title="Italia" class="flag"><img src="https://images.unsplash.com/photo-1544025162-1f2a1b0f4c67?q=80&w=200&auto=format&fit=crop" alt="Italia" loading="lazy"><span>Italia</span></a>
+                <a href="india.html" title="India" class="flag"><img src="https://images.unsplash.com/photo-1604908177522-6b02d4d0b3d7?q=80&w=200&auto=format&fit=crop" alt="India" loading="lazy"><span>India</span></a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="#destacadas">Recetas destacadas</a>
+                <a href="#categorias">Categorías</a>
+                <a href="#cocinas">Cocinas</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="destacadas">
+            <h2>Recetas destacadas</h2>
+            <div class="cards" id="cards-recetas">
+                <article class="receta-card" data-categoria="platos" data-cocina="México"
+                         data-title="Enchiladas verdes" data-country="México"
+                         data-ingredients="Tortillas, pollo, salsa verde, queso" data-steps="1. Preparar salsa. 2. Rellenar tortillas. 3. Hornear.">
+                    <img src="https://images.unsplash.com/photo-1543353071-087092ec3931?q=80&w=800&auto=format&fit=crop" alt="Enchiladas verdes" loading="lazy">
+                    <div class="card-body">
+                        <h3>Enchiladas verdes</h3>
+                        <p class="meta">México — Platos principales</p>
+                        <button class="ver-receta">Ver receta</button>
+                    </div>
+                </article>
+
+                <article class="receta-card" data-categoria="platos" data-cocina="India"
+                         data-title="Pollo al curry" data-country="India"
+                         data-ingredients="Pollo, especias, leche de coco, cebolla" data-steps="1. Marinar. 2. Sofreír especias. 3. Cocinar con leche de coco.">
+                    <img src="https://images.unsplash.com/photo-1604908554021-5e8a1b74d3b1?q=80&w=800&auto=format&fit=crop" alt="Pollo al curry" loading="lazy">
+                    <div class="card-body">
+                        <h3>Pollo al curry</h3>
+                        <p class="meta">India — Platos principales</p>
+                        <button class="ver-receta">Ver receta</button>
+                    </div>
+                </article>
+
+                <article class="receta-card" data-categoria="postres" data-cocina="Francia"
+                         data-title="Pastel de chocolate" data-country="Francia"
+                         data-ingredients="Harina, huevos, chocolate, mantequilla" data-steps="1. Mezclar ingredientes. 2. Hornear. 3. Enfriar y decorar.">
+                    <img src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?q=80&w=800&auto=format&fit=crop" alt="Pastel de chocolate" loading="lazy">
+                    <div class="card-body">
+                        <h3>Pastel de chocolate</h3>
+                        <p class="meta">Francia — Postres</p>
+                        <button class="ver-receta">Ver receta</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="categorias">
+            <h2>Categorías</h2>
+            <div class="categorias-grid">
+                <a class="categoria-card" href="entradas.html">Entradas</a>
+                <a class="categoria-card" href="platos.html">Platos principales</a>
+                <a class="categoria-card" href="postres.html">Postres</a>
+                <a class="categoria-card" href="bebidas.html">Bebidas</a>
+            </div>
+        </section>
+
+        <section id="cocinas">
+            <h2>Cocinas del mundo</h2>
+            <p>Haz clic en una cocina para ver recetas, ingredientes y pasos.</p>
+            <div class="cocinas-grid">
+                <a class="cocina-card" href="mexico.html"><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=800&auto=format&fit=crop" alt="México" loading="lazy"><span>México</span></a>
+                <a class="cocina-card" href="china.html"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="China" loading="lazy"><span>China</span></a>
+                <a class="cocina-card" href="italia.html"><img src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?q=80&w=800&auto=format&fit=crop" alt="Italia" loading="lazy"><span>Italia</span></a>
+                <a class="cocina-card" href="india.html"><img src="https://images.unsplash.com/photo-1604908177522-6b02d4d0b3d7?q=80&w=800&auto=format&fit=crop" alt="India" loading="lazy"><span>India</span></a>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+            <p>¿Tienes una receta para compartir? Escríbenos a <a href="mailto:recetario@ejemplo.com">recetario@ejemplo.com</a></p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Recetario Internacional. Todos los derechos reservados.
+        <button id="topo" title="Volver arriba" aria-label="Volver arriba">↑</button>
+    </footer>
+
+    <!-- Modal receta -->
+    <div id="modal" class="modal" aria-hidden="true" role="dialog">
+        <div class="modal-content" role="document">
+            <button class="modal-close" aria-label="Cerrar">&times;</button>
+            <h3 id="modal-title"></h3>
+            <p id="modal-country" class="meta"></p>
+            <h4>Ingredientes</h4>
+            <p id="modal-ingredients"></p>
+            <h4>Preparación</h4>
+            <p id="modal-steps"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

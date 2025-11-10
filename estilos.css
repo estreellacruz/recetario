@@ -1,0 +1,188 @@
+body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #be9b5a 60%, #e6986e 100%);
+            color: #fff;
+            padding: 40px 0 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        nav {
+            margin-top: 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 500;
+            font-size: 1.1em;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffd180;
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+            padding: 40px 30px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #b46439;
+            margin-bottom: 18px;
+            font-size: 1.5em;
+        }
+        ul {
+             list-style: none;
+            padding: 0;
+        }
+        ul li {
+            background: #fff3e0;
+            margin-bottom: 10px;
+            padding: 12px 18px;
+            border-radius: 6px;
+            box-shadow: 0 1px 4px rgba(255,152,0,0.07);
+        }
+        .contacto {
+            background: #ffe0b2;
+            padding: 18px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 18px 0;
+            background: #914821;
+            color: #fff;
+            margin-top: 40px;
+            border-radius: 0 0 12px 12px;
+        }
+.hero {
+            background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s='); /* imagen genérica de comida */
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+        }
+        .hero::after{
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.35);
+            pointer-events: none;
+        }
+        .hero .content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .flags {
+            margin: 12px 0 20px;
+            font-size: 1.6rem;
+             display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        header nav a {
+            margin: 0 8px;
+            color: #fff;
+            text-decoration: underline;
+        }
+        header .tagline { font-size: 1.1rem; opacity: 0.95; }
+        @media (max-width:600px){
+            .hero { padding: 40px 12px; }
+            .flags { font-size: 1.2rem; gap:6px; }
+        }        
+        /* ...existing code... */
+/* ...existing code... */
+:root{
+  --terracota-1: #7a2e1f; /* oscuro */
+  --terracota-2: #c75a3c; /* principal */
+  --terracota-3: #f2b8a0; /* claro */
+  --sand: #f7efe6;
+  --card: #fff;
+  --muted: #6b655f;
+  --accent-contrast: #ffffff;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  margin:0;
+  background:var(--sand);
+  color:var(--terracota-1);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  background-image: linear-gradient(180deg, rgba(0,0,0,0.18), rgba(0,0,0,0.06)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  color:var(--accent-contrast);
+  padding:56px 18px;
+  text-align:center;
+}
+.hero .content{max-width:1100px;margin:0 auto;position:relative;z-index:2}
+.hero .tagline{opacity:0.95}
+.controls{display:flex;gap:10px;justify-content:center;margin:18px 0;flex-wrap:wrap}
+#search{padding:10px 12px;border-radius:10px;border:2px solid rgba(255,255,255,0.18);min-width:240px}
+#filter-categoria{padding:10px;border-radius:10px;border:2px solid rgba(255,255,255,0.18)}
+
+.flags{margin:16px 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.flag{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,0.08);color:#fff;text-decoration:none;transition:transform .18s, box-shadow .18s}
+.flag img{width:44px;height:44px;border-radius:8px;object-fit:cover;display:block}
+.flag span{font-weight:700}
+
+/* NAV */
+.main-nav{margin-top:10px}
+.main-nav a{color:var(--accent-contrast);margin:0 10px;text-decoration:none;font-weight:600}
+
+/* MAIN CARDS */
+main{max-width:1100px;margin:28px auto;padding:20px;border-radius:14px}
+h1,h2{color:var(--terracota-2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.receta-card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(120,60,50,0.08);display:flex;flex-direction:column}
+.receta-card img{width:100%;height:160px;object-fit:cover;display:block}
+.card-body{padding:14px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.receta-card h3{margin:0 0 6px;color:var(--terracota-1)}
+.meta{color:var(--muted);font-size:0.95rem;margin-bottom:10px}
+.ver-receta{background:var(--terracota-2);color:var(--accent-contrast);border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+
+/* categorías y cocinas */
+.categorias-grid, .cocinas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:12px}
+.categoria-card, .cocina-card{display:block;padding:14px;border-radius:10px;background:linear-gradient(180deg,var(--terracota-3),#fff);text-align:center;text-decoration:none;color:var(--terracota-1);font-weight:700;box-shadow:0 6px 18px rgba(122,46,31,0.06)}
+.cocina-card img{width:100%;height:110px;object-fit:cover;border-radius:8px 8px 0 0;display:block}
+
+/* contacto */
+.contacto{background:linear-gradient(180deg,#fff,#fff3eb);padding:16px;border-radius:10px;margin-top:12px}
+
+/* footer + boton volver arriba */
+footer{text-align:center;padding:18px;color:var(--accent-contrast);background:linear-gradient(90deg,var(--terracota-2),var(--terracota-1));border-radius:8px;margin:24px}
+#topo{position:relative;margin-left:12px;background:rgba(255,255,255,0.18);border:none;color:#fff;padding:6px 8px;border-radius:6px;cursor:pointer}
+
+/* modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.45);padding:20px;z-index:60}
+.modal[aria-hidden="false"]{display:flex}
+.modal-content{background:var(--card);max-width:720px;width:100%;border-radius:12px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,0.25)}
+.modal-close{position:absolute;right:22px;top:18px;background:transparent;border:none;font-size:28px;cursor:pointer}
+
+/* responsive */
+@media (max-width:700px){
+  .controls{flex-direction:column;align-items:center}
+  .receta-card img{height:140px}
+}
